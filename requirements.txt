@@ -1,0 +1,43 @@
+# 项目的Python依赖项列表
+# 使用 `pip install -r requirements.txt` 来安装所有依赖
+
+# --- Core Frameworks ---
+fastapi         # 用于构建后端 API
+uvicorn[standard] # ASGI 服务器，用于运行 FastAPI
+streamlit       # 用于构建前端 Web 界面
+
+# --- LLM & Agent Frameworks ---
+langchain
+langchain-openai
+langchainhub
+langchain-community
+# 可以选择 LangChain 或 LlamaIndex，或者都不用
+# langchain
+# llama-index
+
+# --- Knowledge Base & Search ---
+# PDF解析
+pdfplumber      # 用于解析PDF文件
+pypdf           # 另一个流行的PDF处理库
+
+# 文本分块
+langchain-text-splitters # (如果使用langchain)
+
+# 检索算法
+rank-bm25       # 实现 BM25 算法
+
+# 向量数据库
+faiss-cpu       # Facebook的向量检索引擎 (CPU版)
+# chromadb     # 另一个流行的向量数据库选项
+
+# --- Data & Calculation ---
+numpy
+pandas
+
+# --- Embedding Models ---
+# 根据你选择的向量模型，可能需要安装
+sentence-transformers
+# FlagEmbedding
+
+# --- Testing ---
+pytest

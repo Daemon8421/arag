@@ -1,0 +1,5 @@
+# This is a placeholder file to ensure the directory is created.
+# Users should place their raw financial report PDF files in this directory.
+# For example:
+# - /data/raw_pdfs/tesla_2023_q4.pdf
+# - /data/raw_pdfs/byd_2023_annual_report.pdf
